@@ -1,5 +1,21 @@
 {
-  "devnet": {},
+  "devnet": {
+    "hello-world.bc": {
+      "codeHash": "0x68e6c55c513149a84bfb1d733cefda13cc8189a8cca2744e7487a6ce4167c0b2",
+      "hashType": "data2",
+      "cellDeps": [
+        {
+          "cellDep": {
+            "outPoint": {
+              "txHash": "0xd692f4dda3d6f3a1a7e53803e143f9d4f13b154ac7b2dc99dcbaecf853ad0dc5",
+              "index": 0
+            },
+            "depType": "code"
+          }
+        }
+      ]
+    }
+  },
   "testnet": {},
   "mainnet": {}
 }
